@@ -1,0 +1,97 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+*.manifest
+*.spec
+*.log
+*.pot
+*.mo
+*.cache
+*.coverage
+*.cover
+.hypothesis/
+.pytest_cache/
+.tox/
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+.history/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Playwright
+playwright-report/
+playwright-tests/test-results/
+playwright-tests/.cache/
+
+# Node.js
+node_modules/
+package-lock.json
+yarn.lock
+npm-debug.log*
+
+# Static files
+static/*.log
+
+# Reports
+*.html
+*.xml
+*.json
+!playwright_tests/report_*.json
+
+# Uploads
+uploads/
+
+# Misc
+*.swp
+*.swo
+*.bak
+*.tmp
+*.orig
+*.old
+*.log
+
+# Strand docs
+strands_docs/*.log
+
+# Ignore all secrets and credentials
+*.env
+.env.*
+secrets.*
+credentials.*
+
+# Ignore by pattern
+*.bak
+*.tmp
+*.old
+
+# Uncomment below to ignore everything except tracked files
+# /*
+# !.gitignore
+# !README.md
+
+strands_docs/
